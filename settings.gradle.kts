@@ -25,7 +25,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("androidx") {
-            from("androidx.gradle:gradle-version-catalog:2026.10.01")
+            from("androidx.gradle:gradle-version-catalog:2026.11.01")
         }
     }
 }
