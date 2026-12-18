@@ -11,7 +11,7 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        maven { setUrl("https://developer.huawei.com/repo/") }
+        maven("https://developer.huawei.com/repo/")
     }
 }
 
@@ -21,11 +21,11 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { setUrl("https://developer.huawei.com/repo/") }
+        maven("https://developer.huawei.com/repo/")
     }
     versionCatalogs {
         create("androidx") {
-            from("androidx.gradle:gradle-version-catalog:2026.11.01")
+            from("androidx.gradle:gradle-version-catalog:2026.12.01")
         }
     }
 }
